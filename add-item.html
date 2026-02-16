@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TACKiFY | Add-Item</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+      <header class="top-bar">
+   <div class="logo">TRACKiFY</div>
+    
+    <nav>
+        <a href="https://trackify.wuaze.com/index.html">Home</a>
+       <a href="https://trackify.wuaze.com/products.html">Products</a>
+       <a href="https://trackify.wuaze.com/add-item.html"class="active">Add Item</a>
+       <a href="https://trackify.wuaze.com/reports.html">Reports</a>
+    </nav>
+    </header>
+     
+    <main>
+        <div class="container">
+             <div class="card page-card">
+                <h1 class="main-title">ADD ITEMS</h1>
+                <p>Add new products or edit existing items in your inventory. All fields marked with * are required.</p>
+            </div>
+
+            <div class="card">
+                <h2>Product Information Form</h2>
+                <form id="productForm">
+                    
+                    <div class="form-group">
+                        <label for="productName">Product Name *</label>
+                        <input type="text" id="productName" class="form-control" placeholder="Enter product name" required="">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="productQuantity">Quantity in Stock *</label>
+                        <input type="number" id="productQuantity" class="form-control" min="0" value="0" required="">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="productPrice">Price (GHC)*</label>
+                        <input type="number" id="productPrice" class="form-control" min="0" step="0.01" placeholder="0.00" required="">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="productCost">Cost (GHC)*</label>
+                        <input type="number" id="productCost" class="form-control" min="0" step="0.01" placeholder="0.00">
+                    </div>
+
+                    <div class="form-group">
+                        <label>Product Status *</label>
+                        <div class="input-group">
+                            <div class="input-item">
+                                <input type="radio" id="statusActive" name="productStatus" value="active" checked="" required="">
+                                <label for="statusActive">Active</label>
+                            </div>
+                            <div class="input-item">
+                                <input type="radio" id="statusInactive" name="productStatus" value="inactive">
+                                <label for="statusInactive">Inactive</label>
+                            </div>
+                            <div class="input-item">
+                                <input type="radio" id="statusDiscontinued" name="productStatus" value="discontinued">
+                                <label for="statusDiscontinued">Discontinued</label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Product Attributes</label>
+                        <div class="input-group">
+                            <div class="input-item">
+                                <input type="checkbox" id="attrFragile" name="attributes" value="fragile">
+                                <label for="attrFragile">Fragile Item</label>
+                            </div>
+                            <div class="input-item">
+                                <input type="checkbox" id="attrRestricted" name="attributes" value="restricted">
+                                <label for="attrRestricted">Age Restricted</label>
+                            </div>
+                            <div class="input-item">
+                                <input type="checkbox" id="attrBattery" name="attributes" value="battery">
+                                <label for="attrBattery">Contains Battery</label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="supplierName">Supplier Name</label>
+                        <input type="text" id="supplierName" class="form-control" placeholder="Enter supplier name">
+                    </div>
+
+            
+
+                    <div class="form-group">
+                        <label>Stock Alert Preference</label>
+                        <div class="input-group">
+                            <div class="input-item">
+                                <input type="radio" id="alertEmail" name="alertPreference" value="email" checked="">
+                                <label for="alertEmail">Email Alert</label>
+                            </div>
+                            <div class="input-item">
+                                <input type="radio" id="alertSMS" name="alertPreference" value="sms">
+                                <label for="alertSMS">SMS Alert</label>
+                            </div>
+                            <div class="input-item">
+                                <input type="radio" id="alertBoth" name="alertPreference" value="both">
+                                <label for="alertBoth">Both Email &amp; SMS</label>
+                            </div>
+                            <div class="input-item">
+                                <input type="radio" id="alertNone" name="alertPreference" value="none">
+                                <label for="alertNone">No Alerts</label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Additional Options</label>
+                        <div class="input-group">
+                            <div class="input-item">
+                                <input type="checkbox" id="optTrackSerial" name="options" value="track-serial">
+                                <label for="optTrackSerial">Track Serial Numbers</label>
+                            </div>
+                            <div class="input-item">
+                                <input type="checkbox" id="optRequireApproval" name="options" value="require-approval">
+                                <label for="optRequireApproval">Require Manager Approval</label>
+                            </div>
+                           
+                        </div>
+                    </div>
+
+                    <div class="btn-group">
+                        <button type="submit" class="btn">Save Product</button>
+                        <button type="reset" class="btn btn-secondary">Clear Form</button>
+                        <a href="https://trackify.wuaze.com/add-item.html" class="btn btn-danger">Cancel</a>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </main>
+    
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>TRACKiFY</h3>
+                    <p>Professional inventory management solution for businesses of all sizes.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="https://trackify.wuaze.com/index.html">Home</a></li>
+                        <li><a href="https://trackify.wuaze.com/products.html">Products</a></li>
+                        <li><a href="https://trackify.wuaze.com/add-items.html"class="active">Add Items</a></li>
+                        <li><a href="https://trackify.wuaze.com/reports.html">Reports</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact</h3>
+                    <ul>
+                        <li>Email: <a href="mailto:addi3deh@gmail.com">addi3deh@gmail.com</a></li>
+                        <li>Phone: (+233) 557221675</li>
+                        <li>Hours: Mon-Fri 9AM-5PM</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2026 TRACKiFY | INF 213D Group Project | All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
